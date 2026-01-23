@@ -1,6 +1,6 @@
     
 // CONFIGURATION - Set these values directly in the code
-const apiKey = 'AIzaSyDlzzydz-6OxhztUIwkBVQgqVMhcza3YTk';  // Replace with your actual API key
+const apiKey = process.env.API_KEY;  // Replace with your actual API key
 const resumeText = `DAKSH GOHIL
 
 ABOUT ME
@@ -177,4 +177,5 @@ ${question}`
         isProcessing = false;
     }
 }
+
     
