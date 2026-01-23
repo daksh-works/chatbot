@@ -1,6 +1,8 @@
 from google import genai
+import os
 
-client = genai.Client(api_key="xyz")
+api=os.getenv("API_KEY")
+client = genai.Client(api_key=api)
 
 resume = open("resume.txt", encoding="utf-8").read()
 resume2 = open("resume2.txt", encoding="utf-8").read()
@@ -40,3 +42,4 @@ QUESTION:
 
 
     print(response.text)
+
